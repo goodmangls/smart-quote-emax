@@ -6,9 +6,9 @@ module Constants
     PACKING_MATERIAL_BASE_COST = 15000
     PACKING_LABOR_UNIT_COST = 50000
     DEFAULT_EXCHANGE_RATE = 1300 # 적용 기준환율 (2026-11-24 확인)
-    DEFAULT_FSC_PERCENT = 46.50 # UPS default, effective 2026-11-30
-    DEFAULT_FSC_PERCENT_DHL = 48.00 # DHL default, effective 2026-11-30
-    DEFAULT_FSC_PERCENT_FEDEX = 45.75 # FedEx default, effective 2026-11-30
+    DEFAULT_FSC_PERCENT = 44.00 # UPS default, effective 2026-12-07
+    DEFAULT_FSC_PERCENT_DHL = 45.75 # DHL default, effective 2026-12-07
+    DEFAULT_FSC_PERCENT_FEDEX = 43.25 # FedEx default, effective 2026-12-07
     DEFAULT_FSC_PERCENT_OCS = 25.00 # OCS default, effective 2026-07-20
     MAX_DISCOUNT_PERCENT = 80 # Maximum discount rate (%) — keep in sync with src/config/business-rules.ts
     UPS_FSC_URL = "https://www.ups.com/kr/ko/support/shipping-support/shipping-costs-rates/fuel-surcharges.page"

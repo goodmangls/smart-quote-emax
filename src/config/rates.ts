@@ -14,9 +14,9 @@ export const TRANSIT_TIMES = {
 
 // Market Defaults
 export const DEFAULT_EXCHANGE_RATE = 1300; // 적용 기준환율 (2026-11-24 확인)
-export const DEFAULT_FSC_PERCENT = 46.5; // UPS default, effective 2026-11-30
-export const DEFAULT_FSC_PERCENT_DHL = 48.0; // DHL default, effective 2026-11-30
-export const DEFAULT_FSC_PERCENT_FEDEX = 45.75; // FedEx default, effective 2026-11-30
+export const DEFAULT_FSC_PERCENT = 44.0; // UPS default, effective 2026-12-07
+export const DEFAULT_FSC_PERCENT_DHL = 45.75; // DHL default, effective 2026-12-07
+export const DEFAULT_FSC_PERCENT_FEDEX = 43.25; // FedEx default, effective 2026-12-07
 export const DEFAULT_FSC_PERCENT_OCS = 25.0; // OCS default, effective 2026-07-20
 
 /**
